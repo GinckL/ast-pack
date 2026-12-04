@@ -422,4 +422,5 @@ If ast-pack saved you tokens, a ⭐ helps other developers find it.
 
 </div>
 
-Using ast-pack in research or a write-up? Cite it via [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button). Released under the [MIT License](LICENSE) © 2026 Azimxon Vaxobov (Ginckl).
+Using ast-pack in research or a write-up? Cite it via [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button). Released under the [MIT License](LICENSE) © 2026 Azimxon Vaxobov (Ginckl). 
+## License / MIT
